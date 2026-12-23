@@ -1,0 +1,486 @@
+{
+  "metadata": {
+    "synthetic_disclaimer": "100% fictional toy dataset for educational assessment only. Not real legal, immigration, real-estate, or school admissions advice.",
+    "supported_countries": ["portugal", "netherlands", "spain", "japan"]
+  },
+  "residency_rules": {
+    "portugal": {
+      "country": "portugal",
+      "city": "Lisbon",
+      "currency": "EUR",
+      "tracks": [
+        {
+          "track_id": "digital_nomad",
+          "name": "Synthetic D8 Remote Worker Visa",
+          "min_monthly_income_eur": 3500,
+          "min_savings_eur": 12000,
+          "allows_dependents": true,
+          "dependent_income_uplift_pct": 25,
+          "estimated_processing_weeks": 10,
+          "required_documents": [
+            "Valid family passports (6+ months validity)",
+            "Remote employment contract or freelance client letters",
+            "Last 3 months bank statements showing income threshold",
+            "Clean criminal background check (apostilled)",
+            "Synthetic private family health insurance policy",
+            "12-month rental contract or synthetic accommodation proof"
+          ]
+        },
+        {
+          "track_id": "skilled_worker",
+          "name": "Synthetic D3 Highly Qualified Visa",
+          "min_monthly_income_eur": 2400,
+          "min_savings_eur": 6000,
+          "allows_dependents": true,
+          "dependent_income_uplift_pct": 15,
+          "estimated_processing_weeks": 8,
+          "required_documents": [
+            "Valid family passports",
+            "Signed local employer job offer",
+            "University degree or professional qualification proof",
+            "Clean criminal background check (apostilled)",
+            "Family birth and marriage certificates (apostilled)"
+          ]
+        }
+      ]
+    },
+    "netherlands": {
+      "country": "netherlands",
+      "city": "Amsterdam",
+      "currency": "EUR",
+      "tracks": [
+        {
+          "track_id": "skilled_worker",
+          "name": "Synthetic Highly Skilled Migrant Permit",
+          "min_monthly_income_eur": 4800,
+          "min_savings_eur": 8000,
+          "allows_dependents": true,
+          "dependent_income_uplift_pct": 0,
+          "estimated_processing_weeks": 6,
+          "required_documents": [
+            "Valid family passports",
+            "Recognized sponsor employment contract",
+            "Apostilled marriage and children's birth certificates",
+            "Municipality address registration appointment confirmation"
+          ]
+        },
+        {
+          "track_id": "eu_blue_card",
+          "name": "Synthetic EU Blue Card (NL)",
+          "min_monthly_income_eur": 5600,
+          "min_savings_eur": 8000,
+          "allows_dependents": true,
+          "dependent_income_uplift_pct": 0,
+          "estimated_processing_weeks": 7,
+          "required_documents": [
+            "Valid family passports",
+            "Recognized higher-education diploma evaluation",
+            "Employment contract meeting Blue Card salary threshold",
+            "Apostilled family civil-status documents"
+          ]
+        }
+      ]
+    },
+    "spain": {
+      "country": "spain",
+      "city": "Valencia",
+      "currency": "EUR",
+      "tracks": [
+        {
+          "track_id": "digital_nomad",
+          "name": "Synthetic Spain Remote Telework Visa",
+          "min_monthly_income_eur": 2800,
+          "min_savings_eur": 10000,
+          "allows_dependents": true,
+          "dependent_income_uplift_pct": 25,
+          "estimated_processing_weeks": 6,
+          "required_documents": [
+            "Valid family passports",
+            "Proof of remote employer operating 1+ year",
+            "Social security coverage or private zero-copay health insurance",
+            "Apostilled criminal record checks for adults",
+            "Sworn Spanish translations of marriage and birth certificates"
+          ]
+        },
+        {
+          "track_id": "skilled_worker",
+          "name": "Synthetic Highly Qualified Professional Permit",
+          "min_monthly_income_eur": 3300,
+          "min_savings_eur": 6000,
+          "allows_dependents": true,
+          "dependent_income_uplift_pct": 15,
+          "estimated_processing_weeks": 5,
+          "required_documents": [
+            "Valid family passports",
+            "Spanish employer sponsorship contract",
+            "University degree or 3+ years specialized experience",
+            "Apostilled criminal record and family certificates"
+          ]
+        }
+      ]
+    },
+    "japan": {
+      "country": "japan",
+      "city": "Tokyo",
+      "currency": "EUR",
+      "tracks": [
+        {
+          "track_id": "skilled_worker",
+          "name": "Synthetic Highly Skilled Professional (HSP) Visa",
+          "min_monthly_income_eur": 4200,
+          "min_savings_eur": 10000,
+          "allows_dependents": true,
+          "dependent_income_uplift_pct": 10,
+          "estimated_processing_weeks": 9,
+          "required_documents": [
+            "Valid family passports",
+            "Certificate of Eligibility (COE) sponsored by employer",
+            "HSP points self-assessment sheet (70+ points)",
+            "Family relationship certificates for dependent visas"
+          ]
+        },
+        {
+          "track_id": "intra_company_transfer",
+          "name": "Synthetic Intra-Company Transferee Visa",
+          "min_monthly_income_eur": 3800,
+          "min_savings_eur": 8000,
+          "allows_dependents": true,
+          "dependent_income_uplift_pct": 10,
+          "estimated_processing_weeks": 8,
+          "required_documents": [
+            "Valid family passports",
+            "Transfer letter from parent company (1+ year tenure)",
+            "Certificate of Eligibility (COE)",
+            "Marriage and birth certificates for dependents"
+          ]
+        }
+      ]
+    }
+  },
+  "housing_listings": [
+    {
+      "listing_id": "HOM-LIS-001",
+      "country": "portugal",
+      "city": "Lisbon",
+      "neighborhood": "Estrela",
+      "title": "Bright 3BR Family Flat near Jardim da Estrela (Synthetic)",
+      "bedrooms": 3,
+      "monthly_rent_eur": 2800,
+      "pet_friendly": true,
+      "holding_deposit_eur": 500,
+      "highlights": ["Walkable park access", "Tram line nearby", "Balcony"]
+    },
+    {
+      "listing_id": "HOM-LIS-002",
+      "country": "portugal",
+      "city": "Lisbon",
+      "neighborhood": "Parque das Nacoes",
+      "title": "Modern 3BR Riverfront Apartment (Synthetic)",
+      "bedrooms": 3,
+      "monthly_rent_eur": 2450,
+      "pet_friendly": false,
+      "holding_deposit_eur": 0,
+      "highlights": ["Elevator & garage", "Flat stroller-friendly walkways", "Metro Red Line"]
+    },
+    {
+      "listing_id": "HOM-LIS-003",
+      "country": "portugal",
+      "city": "Lisbon",
+      "neighborhood": "Cascais",
+      "title": "4BR Garden Townhouse in Cascais (Synthetic)",
+      "bedrooms": 4,
+      "monthly_rent_eur": 3400,
+      "pet_friendly": true,
+      "holding_deposit_eur": 800,
+      "highlights": ["Private garden", "Coastal bike path", "Quiet expat community"]
+    },
+    {
+      "listing_id": "HOM-AMS-001",
+      "country": "netherlands",
+      "city": "Amsterdam",
+      "neighborhood": "Amstelveen",
+      "title": "3BR Family Rowhouse with Backyard (Synthetic)",
+      "bedrooms": 3,
+      "monthly_rent_eur": 2950,
+      "pet_friendly": true,
+      "holding_deposit_eur": 600,
+      "highlights": ["Bike lanes to schools", "Green parks", "Tram 25 access"]
+    },
+    {
+      "listing_id": "HOM-AMS-002",
+      "country": "netherlands",
+      "city": "Amsterdam",
+      "neighborhood": "Oud-Zuid",
+      "title": "3BR Classic Canal-District Apartment (Synthetic)",
+      "bedrooms": 3,
+      "monthly_rent_eur": 3700,
+      "pet_friendly": false,
+      "holding_deposit_eur": 1000,
+      "highlights": ["Near Vondelpark", "Walkable cafes", "Top transit links"]
+    },
+    {
+      "listing_id": "HOM-AMS-003",
+      "country": "netherlands",
+      "city": "Amsterdam",
+      "neighborhood": "IJburg",
+      "title": "4BR Contemporary Waterfront Home (Synthetic)",
+      "bedrooms": 4,
+      "monthly_rent_eur": 2750,
+      "pet_friendly": true,
+      "holding_deposit_eur": 0,
+      "highlights": ["Spacious modern layout", "Beach & playgrounds", "Tram 26"]
+    },
+    {
+      "listing_id": "HOM-VLC-001",
+      "country": "spain",
+      "city": "Valencia",
+      "neighborhood": "Campanar",
+      "title": "3BR Family Apartment near Turia Gardens (Synthetic)",
+      "bedrooms": 3,
+      "monthly_rent_eur": 1850,
+      "pet_friendly": true,
+      "holding_deposit_eur": 300,
+      "highlights": ["Next to Turia Park", "Community pool", "Quiet residential street"]
+    },
+    {
+      "listing_id": "HOM-VLC-002",
+      "country": "spain",
+      "city": "Valencia",
+      "neighborhood": "Ruzafa",
+      "title": "2BR Renovated Central Loft (Synthetic)",
+      "bedrooms": 2,
+      "monthly_rent_eur": 1600,
+      "pet_friendly": false,
+      "holding_deposit_eur": 0,
+      "highlights": ["Vibrant central area", "Walkable markets", "Metro access"]
+    },
+    {
+      "listing_id": "HOM-VLC-003",
+      "country": "spain",
+      "city": "Valencia",
+      "neighborhood": "Rocafort",
+      "title": "4BR Detached Villa with Patio (Synthetic)",
+      "bedrooms": 4,
+      "monthly_rent_eur": 2600,
+      "pet_friendly": true,
+      "holding_deposit_eur": 600,
+      "highlights": ["Suburban tranquility", "Near international school buses", "Private yard"]
+    },
+    {
+      "listing_id": "HOM-TYO-001",
+      "country": "japan",
+      "city": "Tokyo",
+      "neighborhood": "Minato",
+      "title": "3BR Expat-Friendly Residence in Hiroo (Synthetic)",
+      "bedrooms": 3,
+      "monthly_rent_eur": 3600,
+      "pet_friendly": true,
+      "holding_deposit_eur": 900,
+      "highlights": ["International groceries", "Arisugawa Park", "Hibiya Line"]
+    },
+    {
+      "listing_id": "HOM-TYO-002",
+      "country": "japan",
+      "city": "Tokyo",
+      "neighborhood": "Setagaya",
+      "title": "3BR Leafy Family House near Komazawa Park (Synthetic)",
+      "bedrooms": 3,
+      "monthly_rent_eur": 2700,
+      "pet_friendly": true,
+      "holding_deposit_eur": 400,
+      "highlights": ["Quiet residential streets", "Large park nearby", "Den-en-toshi Line"]
+    },
+    {
+      "listing_id": "HOM-TYO-003",
+      "country": "japan",
+      "city": "Tokyo",
+      "neighborhood": "Meguro",
+      "title": "2BR Modern Apartment near Meguro River (Synthetic)",
+      "bedrooms": 2,
+      "monthly_rent_eur": 2350,
+      "pet_friendly": false,
+      "holding_deposit_eur": 0,
+      "highlights": ["Walkable station", "Quiet riverside path", "Fast Yamanote link"]
+    }
+  ],
+  "schools": [
+    {
+      "school_id": "SCH-LIS-001",
+      "country": "portugal",
+      "city": "Lisbon",
+      "neighborhood": "Estrela",
+      "name": "Atlantic Horizon International Academy (Synthetic)",
+      "curriculum": "IB",
+      "min_age": 4,
+      "max_age": 18,
+      "annual_tuition_eur": 14500,
+      "languages": ["English", "Portuguese"],
+      "waitlist_status": "open"
+    },
+    {
+      "school_id": "SCH-LIS-002",
+      "country": "portugal",
+      "city": "Lisbon",
+      "neighborhood": "Parque das Nacoes",
+      "name": "Tagus Bilingual Family School (Synthetic)",
+      "curriculum": "Bilingual",
+      "min_age": 3,
+      "max_age": 15,
+      "annual_tuition_eur": 8800,
+      "languages": ["Portuguese", "English"],
+      "waitlist_status": "open"
+    },
+    {
+      "school_id": "SCH-LIS-003",
+      "country": "portugal",
+      "city": "Lisbon",
+      "neighborhood": "Cascais",
+      "name": "Coastal British Preparatory School (Synthetic)",
+      "curriculum": "British",
+      "min_age": 5,
+      "max_age": 18,
+      "annual_tuition_eur": 16200,
+      "languages": ["English"],
+      "waitlist_status": "limited"
+    },
+    {
+      "school_id": "SCH-AMS-001",
+      "country": "netherlands",
+      "city": "Amsterdam",
+      "neighborhood": "Amstelveen",
+      "name": "Lowlands International IB School (Synthetic)",
+      "curriculum": "IB",
+      "min_age": 4,
+      "max_age": 18,
+      "annual_tuition_eur": 11200,
+      "languages": ["English", "Dutch"],
+      "waitlist_status": "open"
+    },
+    {
+      "school_id": "SCH-AMS-002",
+      "country": "netherlands",
+      "city": "Amsterdam",
+      "neighborhood": "Oud-Zuid",
+      "name": "Canalview British Academy (Synthetic)",
+      "curriculum": "British",
+      "min_age": 4,
+      "max_age": 16,
+      "annual_tuition_eur": 17500,
+      "languages": ["English"],
+      "waitlist_status": "limited"
+    },
+    {
+      "school_id": "SCH-AMS-003",
+      "country": "netherlands",
+      "city": "Amsterdam",
+      "neighborhood": "IJburg",
+      "name": "Harbor Dutch-English Bilingual School (Synthetic)",
+      "curriculum": "Bilingual",
+      "min_age": 4,
+      "max_age": 12,
+      "annual_tuition_eur": 4200,
+      "languages": ["Dutch", "English"],
+      "waitlist_status": "open"
+    },
+    {
+      "school_id": "SCH-VLC-001",
+      "country": "spain",
+      "city": "Valencia",
+      "neighborhood": "Rocafort",
+      "name": "Mediterranean IB World School (Synthetic)",
+      "curriculum": "IB",
+      "min_age": 3,
+      "max_age": 18,
+      "annual_tuition_eur": 10800,
+      "languages": ["English", "Spanish"],
+      "waitlist_status": "open"
+    },
+    {
+      "school_id": "SCH-VLC-002",
+      "country": "spain",
+      "city": "Valencia",
+      "neighborhood": "Campanar",
+      "name": "Turia Bilingual Primary & Middle School (Synthetic)",
+      "curriculum": "Bilingual",
+      "min_age": 3,
+      "max_age": 16,
+      "annual_tuition_eur": 6400,
+      "languages": ["Spanish", "English"],
+      "waitlist_status": "open"
+    },
+    {
+      "school_id": "SCH-VLC-003",
+      "country": "spain",
+      "city": "Valencia",
+      "neighborhood": "Rocafort",
+      "name": "Valencia American International School (Synthetic)",
+      "curriculum": "American",
+      "min_age": 5,
+      "max_age": 18,
+      "annual_tuition_eur": 12900,
+      "languages": ["English", "Spanish"],
+      "waitlist_status": "limited"
+    },
+    {
+      "school_id": "SCH-TYO-001",
+      "country": "japan",
+      "city": "Tokyo",
+      "neighborhood": "Minato",
+      "name": "Hiroo International IB Academy (Synthetic)",
+      "curriculum": "IB",
+      "min_age": 5,
+      "max_age": 18,
+      "annual_tuition_eur": 18900,
+      "languages": ["English", "Japanese"],
+      "waitlist_status": "limited"
+    },
+    {
+      "school_id": "SCH-TYO-002",
+      "country": "japan",
+      "city": "Tokyo",
+      "neighborhood": "Setagaya",
+      "name": "Sakura American International School (Synthetic)",
+      "curriculum": "American",
+      "min_age": 4,
+      "max_age": 18,
+      "annual_tuition_eur": 16800,
+      "languages": ["English", "Japanese"],
+      "waitlist_status": "open"
+    },
+    {
+      "school_id": "SCH-TYO-003",
+      "country": "japan",
+      "city": "Tokyo",
+      "neighborhood": "Meguro",
+      "name": "Meguro British Primary & Prep (Synthetic)",
+      "curriculum": "British",
+      "min_age": 4,
+      "max_age": 14,
+      "annual_tuition_eur": 15400,
+      "languages": ["English"],
+      "waitlist_status": "open"
+    }
+  ],
+  "commute_minutes": {
+    "portugal": {
+      "Estrela|Parque das Nacoes": 24,
+      "Estrela|Cascais": 35,
+      "Parque das Nacoes|Cascais": 45
+    },
+    "netherlands": {
+      "Amstelveen|Oud-Zuid": 18,
+      "Amstelveen|IJburg": 36,
+      "Oud-Zuid|IJburg": 28
+    },
+    "spain": {
+      "Campanar|Ruzafa": 16,
+      "Campanar|Rocafort": 20,
+      "Ruzafa|Rocafort": 26
+    },
+    "japan": {
+      "Minato|Setagaya": 25,
+      "Minato|Meguro": 15,
+      "Setagaya|Meguro": 18
+    }
+  }
+}

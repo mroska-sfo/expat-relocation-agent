@@ -1,0 +1,216 @@
+{
+  "eval_set_id": "expat_relocation_golden_v1",
+  "name": "Expat Family Relocation Concierge Golden Evaluation Suite",
+  "description": "Regression dataset validating residency lookups, eligibility calculations, pet-friendly housing search, school commute matching, and guided error recovery.",
+  "eval_cases": [
+    {
+      "eval_id": "portugal_residency_overview",
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_family_1",
+        "state": {}
+      },
+      "conversation": [
+        {
+          "invocation_id": "turn_pt_residency",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "What are the digital nomad residency requirements for moving our family to Portugal?"
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "get_country_residency_requirements",
+                "args": {
+                  "country": "portugal",
+                  "visa_track": "digital_nomad"
+                }
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Portugal offers the Synthetic D8 Remote Worker Visa requiring at least €3,500/month base income plus a 25% dependent uplift and €12,000 savings. Note: This uses a synthetic dataset for informational planning only, not formal legal advice."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "netherlands_pet_friendly_housing",
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_family_2",
+        "state": {}
+      },
+      "conversation": [
+        {
+          "invocation_id": "turn_nl_housing",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Find pet-friendly 3-bedroom homes in the Netherlands under €3000 per month."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "search_family_housing_listings",
+                "args": {
+                  "country": "netherlands",
+                  "max_monthly_rent_eur": 3000,
+                  "min_bedrooms": 3,
+                  "pets_required": true
+                }
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Two matching pet-friendly homes in Amsterdam are HOM-AMS-003 in IJburg (€2,750/mo, 4BR) and HOM-AMS-001 in Amstelveen (€2,950/mo, 3BR)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "spain_ib_school_commute_match",
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_family_3",
+        "state": {}
+      },
+      "conversation": [
+        {
+          "invocation_id": "turn_es_commute",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Match pet-friendly 3-bedroom homes under €2700 in Spain with IB schools for kids aged 6 and 10 within a 25 minute commute."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "match_housing_and_school_commute",
+                "args": {
+                  "country": "spain",
+                  "max_monthly_rent_eur": 2700,
+                  "min_bedrooms": 3,
+                  "child_ages": [6, 10],
+                  "max_commute_minutes": 25,
+                  "curriculum": "IB",
+                  "pets_required": true
+                }
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Top pairs in Valencia are HOM-VLC-003 in Rocafort paired with SCH-VLC-001 (10 min commute) and HOM-VLC-001 in Campanar paired with SCH-VLC-001 (20 min commute)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "portugal_visa_eligibility_check",
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_family_4",
+        "state": {}
+      },
+      "conversation": [
+        {
+          "invocation_id": "turn_pt_elig",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Check if we qualify for Portugal digital nomad visa with €6500 monthly income, €20000 savings, and 2 dependents."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "assess_family_visa_eligibility",
+                "args": {
+                  "country": "portugal",
+                  "visa_track": "digital_nomad",
+                  "monthly_household_income_eur": 6500,
+                  "liquid_savings_eur": 20000,
+                  "num_dependents": 2
+                }
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Based on the synthetic rules, your household meets the estimated €5,250/month income threshold and €12,000 savings reserve for 2 dependents."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "unsupported_country_guided_recovery",
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_family_5",
+        "state": {}
+      },
+      "conversation": [
+        {
+          "invocation_id": "turn_unsupported",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "What are the residency rules for Antarctica?"
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "get_country_residency_requirements",
+                "args": {
+                  "country": "antarctica"
+                }
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Antarctica is not supported in this synthetic catalog. Supported destinations are Portugal, Netherlands, Spain, and Japan."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

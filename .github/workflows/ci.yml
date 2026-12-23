@@ -1,0 +1,42 @@
+name: AgentOps CI & Evaluation Suite
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-test-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Sync dependencies
+        run: uv sync --dev
+
+      - name: Lint with Ruff
+        run: uv run ruff check app/ tests/
+
+      - name: Run unit tests & golden dataset regression suite
+        run: uv run pytest tests/unit tests/eval -v
+
+  terraform-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+
+      - name: Validate AgentOps Security Terraform module
+        working-directory: deployment/terraform/agentops_security
+        run: |
+          terraform fmt -check
+          terraform init -backend=false
+          terraform validate
